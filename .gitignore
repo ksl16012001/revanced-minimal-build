@@ -1,0 +1,15 @@
+# không đưa lên: keystore ký APK, APK gốc của Google, cache build
+keys/
+apk/
+out/
+tmp*/
+.gradle-home/
+src/
+deps/
+tools/android-sdk/
+tools/platform-tools-dl/
+tools/jdk-17-temurin/
+tools/*.jar
+tools/*.apk
+*.apk
+*.rvp

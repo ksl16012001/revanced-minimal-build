@@ -1,0 +1,17 @@
+device: 2602BPC18G | app: versionName=21.03.36
+== nền/pin: standby-bucket=10  bg-restricted=No operations.
+Default mode: allow
+== 1) mở video aqz-KE-bpKQ
+   t+0s  NONE pos=0 updated=86394853
+   t+1s  PLAYING pos=0 updated=86395550
+   => bắt đầu phát sau 1340 ms
+== 2) bấm Home (app xuống nền, phát nền) — pid 32379
+   sau 5 s ở nền: PAUSED 9937 86406092  pid=32379
+== 3) dừng từ thông báo, chờ 30 s
+   PAUSED 9937 86406092
+   trước khi phát tiếp: pid=32379 focus=mCurrentFocus=Window{8d050cc u0 com.mi.android.globallauncher/com.miui.home.laun
+== 4) phát tiếp từ thông báo
+   t+0s  PLAYING pos=9937 updated=86439385
+   => phát tiếp sau 85 ms
+   kiểm tra tiến độ: sau 10 s phát, vị trí 9937 -> 20231 ms (kỳ vọng +~10000); pid=32379
+== logcat liên quan (spoof/kill/network)

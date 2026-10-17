@@ -1,0 +1,33 @@
+diff --git a/settings.gradle.kts b/settings.gradle.kts
+index 1a95f2d06..b4054b348 100644
+--- a/settings.gradle.kts
++++ b/settings.gradle.kts
+@@ -2,13 +2,9 @@ rootProject.name = "revanced-patches"
+ 
+ pluginManagement {
+     repositories {
++        mavenLocal()
+         gradlePluginPortal()
+         google()
+-        maven {
+-            name = "githubPackages"
+-            url = uri("https://maven.pkg.github.com/revanced/revanced-patches-gradle-plugin")
+-            credentials(PasswordCredentials::class)
+-        }
+         // TODO: Remove once https://github.com/google/protobuf-gradle-plugin/pull/797 is merged.
+         maven { url = uri("https://jitpack.io") }
+     }
+@@ -26,6 +22,13 @@ plugins {
+     id("app.revanced.patches") version "1.0.0-dev.10"
+ }
+ 
++// Offline build: use ~/.m2 (mavenLocal) instead of GitHub Packages.
++@Suppress("UnstableApiUsage")
++dependencyResolutionManagement.repositories.apply {
++    removeIf { it.name == "githubPackages" }
++    mavenLocal()
++}
++
+ settings {
+     extensions {
+         defaultNamespace = "app.revanced.extension"

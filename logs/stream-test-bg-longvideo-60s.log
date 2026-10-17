@@ -1,0 +1,16 @@
+device: 2602BPC18G | app: versionName=21.03.36
+== nền/pin: standby-bucket=10  bg-restricted=No operations.
+Default mode: allow
+== 1) mở video RnHrmCjH_qo
+   t+1s  NONE pos=0 updated=86157994
+   t+2s  PLAYING pos=0 updated=86159469
+   => bắt đầu phát sau 2469 ms
+== 2) bấm Home (app xuống nền, phát nền) — pid 30681
+   sau 5 s ở nền:   pid=2595
+== 3) dừng từ thông báo, chờ 60 s
+   
+   trước khi phát tiếp: pid=2595 focus=mCurrentFocus=Window{8d050cc u0 com.mi.android.globallauncher/com.miui.home.laun
+== 4) phát tiếp từ thông báo
+   => KHÔNG PHÁT TIẾP trong 120 s
+   kiểm tra tiến độ: sau 10 s phát, vị trí  ->  ms (kỳ vọng +~10000); pid=8316
+== logcat liên quan (spoof/kill/network)

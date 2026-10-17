@@ -1,0 +1,97 @@
+Process: app.revanced.android.youtube
+PID: 30681
+UID: 10384
+Frozen: false
+Flags: 0x20fbbe44
+Package: app.revanced.android.youtube v1560798656 (21.03.36)
+Foreground: Yes
+Process-Runtime: 11800
+Timestamp: 2026-10-17 09:59:56.112+0700
+Build: POCO/dash_global/dash:16/BP2A.250605.031.A3/OS3.0.302.0.WPLMIXM:user/release-keys
+Crash-Handler: iqc
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+java.lang.RuntimeException: android.os.TransactionTooLargeException: data parcel size 600116 bytes
+Bundle stats:
+  android:viewHierarchyState [size=18420]
+    android:views [size=18152]
+  androidx.lifecycle.BundlableSavedStateRegistry.key [size=580412]
+    androidx.lifecycle.internal.SavedStateHandlesProvider [size=2836]
+    android:support:activity-result [size=3640]
+      KEY_COMPONENT_ACTIVITY_REGISTERED_KEYS [size=3056]
+    android:support:fragments [size=572172]
+      fragment_5c2f3c49-e546-4718-8c19-6541fb148085 [size=564684]
+        savedInstanceState [size=563960]
+          watch_history_list_iterator [size=563588]
+      fragment_bd899a0c-559a-4076-a6db-a2421e962e5e [size=4044]
+        viewState [size=2192]
+PersistableBundle stats:
+  [null]
+	at android.app.servertransaction.PendingTransactionActions$StopInfo.run(PendingTransactionActions.java:146)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10089)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+Caused by: android.os.TransactionTooLargeException: data parcel size 600116 bytes
+	at android.os.BinderProxy.transactNative(Native Method)
+	at android.os.BinderProxy.transact(BinderProxy.java:736)
+	at android.app.IActivityClientController$Stub$Proxy.activityStopped(IActivityClientController.java:1546)
+	at android.app.ActivityClient.activityStopped(ActivityClient.java:106)
+	at android.app.servertransaction.PendingTransactionActions$StopInfo.run(PendingTransactionActions.java:135)
+	... 8 more
+
+========================================
+2026-10-17 10:10:01 data_app_crash (text, 2248 bytes)
+SystemUptimeMs: 50301038
+Process: app.revanced.android.youtube
+PID: 15520
+UID: 10384
+Frozen: false
+Flags: 0x20fbbe44
+Package: app.revanced.android.youtube v1560798656 (21.03.36)
+Foreground: Yes
+Process-Runtime: 16331
+Timestamp: 2026-10-17 10:10:01.727+0700
+Build: POCO/dash_global/dash:16/BP2A.250605.031.A3/OS3.0.302.0.WPLMIXM:user/release-keys
+Crash-Handler: iqc
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+java.lang.RuntimeException: android.os.TransactionTooLargeException: data parcel size 1073172 bytes
+Bundle stats:
+  android:viewHierarchyState [size=12660]
+    android:views [size=12392]
+  androidx.lifecycle.BundlableSavedStateRegistry.key [size=1059228]
+    androidx.lifecycle.internal.SavedStateHandlesProvider [size=2836]
+    android:support:activity-result [size=3640]
+      KEY_COMPONENT_ACTIVITY_REGISTERED_KEYS [size=3056]
+    android:support:fragments [size=1050988]
+      fragment_dea6d8f0-c654-415d-960d-ad0fbc29a45d [size=4044]
+        viewState [size=2192]
+      fragment_80e84ecd-36f7-4c17-bc4b-fd742e4cf625 [size=1043500]
+        savedInstanceState [size=1042776]
+          watch_history_list_iterator [size=1042404]
+PersistableBundle stats:
+  [null]
+	at android.app.servertransaction.PendingTransactionActions$StopInfo.run(PendingTransactionActions.java:146)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10089)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+Caused by: android.os.TransactionTooLargeException: data parcel size 1073172 bytes
+	at android.os.BinderProxy.transactNative(Native Method)
+	at android.os.BinderProxy.transact(BinderProxy.java:736)
+	at android.app.IActivityClientController$Stub$Proxy.activityStopped(IActivityClientController.java:1546)
+	at android.app.ActivityClient.activityStopped(ActivityClient.java:106)
+	at android.app.servertransaction.PendingTransactionActions$StopInfo.run(PendingTransactionActions.java:135)
+	... 8 more
+
