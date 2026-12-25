@@ -1,0 +1,20 @@
+diff --git a/patches/src/main/kotlin/app/revanced/patches/youtube/misc/settings/SettingsPatch.kt b/patches/src/main/kotlin/app/revanced/patches/youtube/misc/settings/SettingsPatch.kt
+index dd3dd0176..1769d8b97 100644
+--- a/patches/src/main/kotlin/app/revanced/patches/youtube/misc/settings/SettingsPatch.kt
++++ b/patches/src/main/kotlin/app/revanced/patches/youtube/misc/settings/SettingsPatch.kt
+@@ -17,7 +17,6 @@ import app.revanced.patches.shared.misc.settings.overrideThemeColors
+ import app.revanced.patches.shared.misc.settings.preference.*
+ import app.revanced.patches.shared.misc.settings.preference.PreferenceScreenPreference.Sorting
+ import app.revanced.patches.shared.misc.settings.settingsPatch
+-import app.revanced.patches.youtube.misc.check.checkEnvironmentPatch
+ import app.revanced.patches.youtube.misc.extension.sharedExtensionPatch
+ import app.revanced.patches.youtube.misc.fix.contentprovider.fixContentProviderPatch
+ import app.revanced.patches.youtube.misc.fix.playbackspeed.fixPlaybackSpeedWhilePlayingPatch
+@@ -170,7 +169,6 @@ val settingsPatch = bytecodePatch(
+         fixContentProviderPatch,
+         // Currently there is no easy way to make a mandatory patch,
+         // so for now this is a dependent of this patch.
+-        checkEnvironmentPatch,
+     )
+ 
+     apply {

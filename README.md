@@ -104,3 +104,31 @@ Crash report: `out\crash-TransactionTooLarge-newphone.txt`. Lỗi nằm ở tr�
 - `.rvp` tự build không có chữ ký PGP của ReVanced nên CLI cần `-b` (script đã thêm).
 - Keystore trong `keys\` quyết định APK sau cập nhật đè được bản cũ; mất keystore là phải gỡ cài lại.
 - Mã nguồn ReVanced theo GPL-3.0. APK YouTube gốc là của Google, env không tải và không phân phối nó.
+
+## Custom Tube một file: nhúng MicroG và bỏ kiểm tra môi trường (25/12/2026)
+
+Hai thay đổi tự viết trên nhánh `local/fixes`, mã ở `patch/`:
+
+| Thay đổi | File | Tác dụng |
+|---|---|---|
+| Bỏ kiểm tra môi trường | `patch/no-env-check/SettingsPatch.kt.diff` | Gỡ phụ thuộc `checkEnvironmentPatch` khỏi bản vá Settings của YouTube. Hết hộp thoại "Checks failed / This app does not appear to be patched by you" khi APK không do ReVanced Manager cài hoặc đã patch lâu ngày |
+| Bundle GmsCore | `patch/bundle-gmscore/` | Bản vá mới `Bundle GmsCore` (mặc định tắt). Chép APK MicroG vào `assets/revanced_gmscore.apk`, thêm quyền `REQUEST_INSTALL_PACKAGES`. Lần mở đầu, nếu máy chưa có MicroG, app tự gọi trình cài hệ thống (PackageInstaller), người dùng xác nhận một lần |
+
+MicroG vẫn là ứng dụng riêng trên máy (`app.revanced.android.gms`); chỉ là không phải tải và cài tay file thứ hai.
+
+Lệnh patch bản gộp (chạy trong `revanced-build\`):
+
+```
+tools\jdk-17-temurin\bin\java.exe -jar tools\revanced-cli-6.0.0-all.jar patch -p out\patches.rvp -b -f ^
+  -o out\youtube-21.03.36-customtube-bundled.apk -t tmp ^
+  --keystore keys\revanced.keystore --keystore-entry-alias revanced --keystore-entry-password revanced --purge --exclusive ^
+  -e "Hide ads" -e "Video ads" -e "Remove background playback restrictions" -e "GmsCore support" ^
+  -e "Spoof video streams" -e "Fix oversized saved state" ^
+  -e "Custom branding" -O "App name=Custom Tube" ^
+  -e "Bundle GmsCore" -O "GmsCore APK=<đường dẫn tuyệt đối tới app.revanced.android.gms-*.apk>" ^
+  apk\youtube-21.03.36.apk
+```
+
+`-f` là bắt buộc với 21.03.36 vì "Spoof video streams" chỉ khai báo tương thích tới 20.40.45.
+
+Đã kiểm tra tĩnh: 8 bản vá thành công (`logs/patch-21.03.36-customtube-bundled.log`), asset khớp MD5 với APK MicroG gốc, manifest có quyền cài, ký cùng keystore. **Chưa** chạy thử luồng tự cài MicroG trên máy thật.

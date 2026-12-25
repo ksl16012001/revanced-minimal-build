@@ -1,0 +1,13 @@
+diff --git a/extensions/shared/library/src/main/java/app/revanced/extension/shared/GmsCoreSupport.java b/extensions/shared/library/src/main/java/app/revanced/extension/shared/GmsCoreSupport.java
+index bafdc0416..dcf166b28 100644
+--- a/extensions/shared/library/src/main/java/app/revanced/extension/shared/GmsCoreSupport.java
++++ b/extensions/shared/library/src/main/java/app/revanced/extension/shared/GmsCoreSupport.java
+@@ -169,6 +169,8 @@ public class GmsCoreSupport {
+                     manager.getPackageInfo(packageName, PackageManager.GET_ACTIVITIES);
+                 } catch (PackageManager.NameNotFoundException exception) {
+                     Logger.printInfo(() -> "GmsCore was not found");
++                    // Self-built APKs may carry GmsCore in their assets ("Bundle GmsCore" patch).
++                    if (BundledGmsCoreInstaller.install(context)) return;
+                     // Cannot show a dialog and must show a toast,
+                     // because on some installations the app crashes before a dialog can be displayed.
+                     Utils.showToastLong(str("revanced_gms_core_toast_not_installed_message"));

@@ -10,3 +10,11 @@ File trong Release:
 Cài GmsCore (MicroG của ReVanced) trước: https://github.com/ReVanced/GmsCore/releases
 
 Package: `app.revanced.android.youtube`, chạy song song YouTube gốc. Ký bằng keystore riêng của tác giả repo.
+
+# v1.2.0 – Custom Tube một file (MicroG nhúng sẵn, không còn "Checks failed")
+
+- `youtube-21.03.36-customtube-bundled.apk` – Custom Tube kèm MicroG bên trong (224 MB). Lần mở đầu tự gọi cài MicroG nếu máy chưa có. Luồng tự cài chưa được thử trên máy thật.
+- `youtube-21.03.36-customtube-nocheck.apk` – Custom Tube không nhúng MicroG (123 MB), đã bỏ kiểm tra môi trường. Cần cài MicroG riêng.
+- `patches-6.1.1-dev.4-local.rvp` – patches tự build, có thêm bản vá `Bundle GmsCore` và đã gỡ kiểm tra môi trường.
+
+Cả hai APK ký cùng keystore với các bản trước nên cài đè được.
