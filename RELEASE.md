@@ -18,3 +18,11 @@ Package: `app.revanced.android.youtube`, chạy song song YouTube gốc. Ký b�
 - `patches-6.1.1-dev.4-local.rvp` – patches tự build, có thêm bản vá `Bundle GmsCore` và đã gỡ kiểm tra môi trường.
 
 Cả hai APK ký cùng keystore với các bản trước nên cài đè được.
+
+# v1.3.0 – Custom Tube, luồng mặc định YouTube Studio
+
+- `youtube-21.03.36-customtube-studio-bundled.apk` – Custom Tube kèm MicroG bên trong (224 MB), client giả mạo mặc định là YouTube Studio.
+- `youtube-21.03.36-customtube-studio.apk` – như trên, không kèm MicroG (123 MB).
+- `patches-6.1.1-dev.4-local.rvp` – patches tự build tương ứng.
+
+Client YouTube Studio cần đăng nhập Google qua MicroG, không phát livestream và không có HDR. Chưa đo phát thử trên máy thật. Ký cùng keystore với các bản trước nên cài đè được.

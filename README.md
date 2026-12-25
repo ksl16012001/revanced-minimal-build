@@ -132,3 +132,13 @@ tools\jdk-17-temurin\bin\java.exe -jar tools\revanced-cli-6.0.0-all.jar patch -p
 `-f` là bắt buộc với 21.03.36 vì "Spoof video streams" chỉ khai báo tương thích tới 20.40.45.
 
 Đã kiểm tra tĩnh: 8 bản vá thành công (`logs/patch-21.03.36-customtube-bundled.log`), asset khớp MD5 với APK MicroG gốc, manifest có quyền cài, ký cùng keystore. **Chưa** chạy thử luồng tự cài MicroG trên máy thật.
+
+## Luồng giả mạo mặc định: YouTube Studio (25/12/2026)
+
+`patch/studio-default/default-client.diff` đổi client mặc định của "Spoof video streams" từ `ANDROID_REEL_NO_AUTH` sang `ANDROID_CREATOR` (hiện trong cài đặt là "Android Studio"), vì client không đăng nhập hay lỗi.
+
+- Cần đăng nhập Google qua MicroG; chưa đăng nhập thì app rơi về client dự phòng.
+- Không phát được livestream, không có HDR (giới hạn ghi trong mã nguồn ReVanced). Phát được video có nhạc và video gắn nhãn trẻ em.
+- Nếu trước đó đã tự chọn client trong cài đặt ReVanced thì lựa chọn cũ được giữ.
+
+**Chưa** đo phát thử trên máy thật.

@@ -1,0 +1,109 @@
+INFO: Loading patches 
+INFO: Decoding manifest 
+INFO: "Export all activities" disabled 
+INFO: "Hide ADB status" disabled 
+INFO: "Hide app icon" disabled 
+INFO: "Spoof build info" disabled 
+INFO: "Hide mock location" disabled 
+INFO: "Spoof SIM provider" disabled 
+INFO: "Spoof Wi-Fi connection" disabled 
+INFO: "Custom network security" disabled 
+INFO: "Enable Android debugging" disabled 
+INFO: "Export internal data documents provider" disabled 
+INFO: "Hex" disabled 
+INFO: "Predictive back gesture" disabled 
+INFO: "Override certificate pinning" disabled 
+INFO: "Change package name" disabled 
+INFO: "Disable Play Integrity" disabled 
+INFO: "Spoof Play Age Signals" disabled 
+INFO: "Remove screen capture restriction" disabled 
+INFO: "Prevent screenshot detection" disabled 
+INFO: "Remove screenshot restriction" disabled 
+INFO: "Remove share targets" disabled 
+INFO: "Enable ROM signature spoofing" disabled 
+INFO: "Spoof keystore security level" disabled 
+INFO: "Spoof root of trust" disabled 
+INFO: "Set target SDK version 34" disabled 
+INFO: "Change version code" disabled 
+INFO: "Disable PairIP license check" disabled 
+INFO: "Disable Sentry telemetry" disabled 
+INFO: "Copy video URL" disabled 
+INFO: "Remove viewer discretion dialog" disabled 
+INFO: "Add more double tap to seek length options" disabled 
+INFO: "Disable double tap actions" disabled 
+INFO: "Downloads" disabled 
+INFO: "Disable haptic feedback" disabled 
+INFO: "Seekbar" disabled 
+INFO: "Swipe controls" disabled 
+INFO: "Disable auto captions" disabled 
+INFO: "Change header" disabled 
+INFO: "Hide video action buttons" disabled 
+INFO: "Navigation bar" disabled 
+INFO: "Hide player overlay buttons" disabled 
+INFO: "Change form factor" disabled 
+INFO: "Hide autoplay preview" disabled 
+INFO: "Hide end screen cards" disabled 
+INFO: "Hide end screen suggested video" disabled 
+INFO: "Disable fullscreen ambient mode" disabled 
+INFO: "Hide layout components" disabled 
+INFO: "Hide info cards" disabled 
+INFO: "Hide player flyout menu items" disabled 
+INFO: "Disable player popup panels" disabled 
+INFO: "Hide related video overlay" disabled 
+INFO: "Disable rolling number animations" disabled 
+INFO: "Hide Shorts components" disabled 
+INFO: "Disable sign in to TV popup" disabled 
+INFO: "Hide timestamp" disabled 
+INFO: "Miniplayer" disabled 
+INFO: "Exit fullscreen" disabled 
+INFO: "Open videos fullscreen" disabled 
+INFO: "Custom player overlay opacity" disabled 
+INFO: "Return YouTube Dislike" disabled 
+INFO: "Shorts autoplay" disabled 
+INFO: "Dim Shorts overlay" disabled 
+INFO: "Open Shorts in regular player" disabled 
+INFO: "SponsorBlock" disabled 
+INFO: "Spoof app version" disabled 
+INFO: "Change start page" disabled 
+INFO: "Disable resuming Shorts on startup" disabled 
+INFO: "Theme" disabled 
+INFO: "Alternative thumbnails" disabled 
+INFO: "Bypass image region restrictions" disabled 
+INFO: "Announcements" disabled 
+INFO: "Pause on audio interrupt" disabled 
+INFO: "Enable debugging" disabled 
+INFO: "Spoof device dimensions" disabled 
+INFO: "Check watch history domain name resolution" disabled 
+INFO: "Bundle GmsCore" disabled 
+INFO: "Bypass URL redirects" disabled 
+INFO: "Open links externally" disabled 
+INFO: "Loop video" disabled 
+INFO: "Sanitize sharing links" disabled 
+INFO: "Force original audio" disabled 
+INFO: "Disable video codecs" disabled 
+INFO: "Video quality" disabled 
+INFO: "Playback speed" disabled 
+INFO: Setting patch options 
+INFO: Decoding resources 
+INFO: "Fix oversized saved state" succeeded 
+INFO: "GmsCore support" succeeded 
+INFO: "Hide ads" succeeded 
+INFO: "Remove background playback restrictions" succeeded 
+INFO: "Spoof video streams" succeeded 
+INFO: "Video ads" succeeded 
+INFO: "Custom branding" succeeded 
+INFO: Compiling patched dex files 
+INFO: Compiled classes.dex 
+INFO: Compiled classes2.dex 
+INFO: Compiled classes3.dex 
+INFO: Compiled classes4.dex 
+INFO: Compiled classes5.dex 
+INFO: Compiled classes6.dex 
+INFO: Compiled classes7.dex 
+INFO: Compiled classes8.dex 
+INFO: Compiling patched resources 
+INFO: Aligning APK 
+INFO: Signing APK 
+INFO: Saved to M:\LF\revanced-build\out\youtube-21.03.36-customtube-studio.apk 
+INFO: Purging temporary files 
+INFO: Purged resource cache directory 

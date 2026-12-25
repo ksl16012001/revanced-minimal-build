@@ -1,0 +1,26 @@
+diff --git a/extensions/shared/library/src/main/java/app/revanced/extension/shared/spoof/SpoofVideoStreamsPatch.java b/extensions/shared/library/src/main/java/app/revanced/extension/shared/spoof/SpoofVideoStreamsPatch.java
+index 92bf01130..a2e93e881 100644
+--- a/extensions/shared/library/src/main/java/app/revanced/extension/shared/spoof/SpoofVideoStreamsPatch.java
++++ b/extensions/shared/library/src/main/java/app/revanced/extension/shared/spoof/SpoofVideoStreamsPatch.java
+@@ -38,7 +38,7 @@ public class SpoofVideoStreamsPatch {
+     @Nullable
+     private static volatile AppLanguage languageOverride;
+ 
+-    private static volatile ClientType preferredClient = ClientType.ANDROID_REEL_NO_AUTH;
++    private static volatile ClientType preferredClient = ClientType.ANDROID_CREATOR;
+ 
+     /**
+      * @return If this patch was included during patching.
+diff --git a/extensions/youtube/src/main/java/app/revanced/extension/youtube/settings/Settings.java b/extensions/youtube/src/main/java/app/revanced/extension/youtube/settings/Settings.java
+index d4d947920..335c7b3f5 100644
+--- a/extensions/youtube/src/main/java/app/revanced/extension/youtube/settings/Settings.java
++++ b/extensions/youtube/src/main/java/app/revanced/extension/youtube/settings/Settings.java
+@@ -393,7 +393,7 @@ public class Settings extends YouTubeAndMusicSettings {
+     public static final BooleanSetting EXTERNAL_BROWSER = new BooleanSetting("revanced_external_browser", TRUE, true);
+     public static final BooleanSetting SPOOF_DEVICE_DIMENSIONS = new BooleanSetting("revanced_spoof_device_dimensions", FALSE, true,
+             "revanced_spoof_device_dimensions_user_dialog_message");
+-    public static final EnumSetting<ClientType> SPOOF_VIDEO_STREAMS_CLIENT_TYPE = new EnumSetting<>("revanced_spoof_video_streams_client_type", ClientType.ANDROID_REEL_NO_AUTH, true, parent(SPOOF_VIDEO_STREAMS));
++    public static final EnumSetting<ClientType> SPOOF_VIDEO_STREAMS_CLIENT_TYPE = new EnumSetting<>("revanced_spoof_video_streams_client_type", ClientType.ANDROID_CREATOR, true, parent(SPOOF_VIDEO_STREAMS));
+     public static final BooleanSetting SPOOF_VIDEO_STREAMS_AV1 = new BooleanSetting("revanced_spoof_video_streams_av1", FALSE, true,
+             "revanced_spoof_video_streams_av1_user_dialog_message", new SpoofClientAv1Availability());
+ 
