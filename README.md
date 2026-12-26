@@ -142,3 +142,7 @@ tools\jdk-17-temurin\bin\java.exe -jar tools\revanced-cli-6.0.0-all.jar patch -p
 - Nếu trước đó đã tự chọn client trong cài đặt ReVanced thì lựa chọn cũ được giữ.
 
 **Chưa** đo phát thử trên máy thật.
+
+## Giữ Nền: app cấp quyền chạy nền để sửa chậm thông báo (26/12/2026)
+
+Thư mục [`bgkeeper/`](bgkeeper/) là một app Android riêng (không phải bản vá ReVanced), dùng Shizuku để bỏ tối ưu pin, cho chạy nền và tự khởi chạy cho app nhắn tin, mạng xã hội, GMS và MicroG trên HyperOS. APK ở Release `bgkeeper-v1.0`. **Chưa** chạy thử trên máy thật.

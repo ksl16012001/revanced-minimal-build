@@ -4,7 +4,7 @@ apk/
 out/
 tmp*/
 .gradle-home/
-src/
+/src/
 deps/
 tools/android-sdk/
 tools/platform-tools-dl/
