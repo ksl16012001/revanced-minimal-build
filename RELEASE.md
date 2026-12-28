@@ -26,3 +26,11 @@ Cả hai APK ký cùng keystore với các bản trước nên cài đè đượ
 - `patches-6.1.1-dev.4-local.rvp` – patches tự build tương ứng.
 
 Client YouTube Studio cần đăng nhập Google qua MicroG, không phát livestream và không có HDR. Chưa đo phát thử trên máy thật. Ký cùng keystore với các bản trước nên cài đè được.
+
+# v1.4.0 – Custom Tube tắt hình trong hình (PiP)
+
+- `youtube-21.03.36-customtube-nopip-bundled.apk` – Custom Tube kèm MicroG (224 MB), đã tắt PiP trong app.
+- `youtube-21.03.36-customtube-nopip.apk` – như trên, không kèm MicroG (123 MB).
+- `patches-6.1.1-dev.4-local.rvp` – patches tự build, có thêm bản vá `Disable picture-in-picture`.
+
+Giữ các thay đổi của v1.3.0 (client mặc định YouTube Studio, bỏ kiểm tra môi trường). Chưa phát thử trên máy thật. Ký cùng keystore với các bản trước nên cài đè được.

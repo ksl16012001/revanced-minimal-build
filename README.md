@@ -146,3 +146,9 @@ tools\jdk-17-temurin\bin\java.exe -jar tools\revanced-cli-6.0.0-all.jar patch -p
 ## Giữ Nền: app cấp quyền chạy nền để sửa chậm thông báo (26/12/2026)
 
 Thư mục [`bgkeeper/`](bgkeeper/) là một app Android riêng (không phải bản vá ReVanced), dùng Shizuku để bỏ tối ưu pin, cho chạy nền và tự khởi chạy cho app nhắn tin, mạng xã hội, GMS và MicroG trên HyperOS. APK ở Release `bgkeeper-v1.0`. **Chưa** chạy thử trên máy thật.
+
+## Tắt hình trong hình (PiP) ngay trong APK (28/12/2026)
+
+Bản vá tự viết `Disable picture-in-picture` (`patch/disable-pip/`, mặc định tắt, bật bằng `-e "Disable picture-in-picture"`): chèn `const/4 vX, 0x2` sau lời gọi `AppOpsManager.checkOpNoThrow("android:picture_in_picture", ...)`, để app luôn coi quyền PiP là bị từ chối. Tác dụng giống `cmd appops set <gói> PICTURE_IN_PICTURE deny` nhưng không mất khi cài lại hay flash ROM. Thoát app thì không hiện cửa sổ nổi, phát nền vẫn tiếp tục.
+
+Đã kiểm tra tĩnh: 8/8 và 9/9 bản vá thành công (`logs/patch-21.03.36-customtube-nopip*.log`), mã trong APK đầu ra đã được ghi đè đúng chỗ. **Chưa** phát thử trên máy thật; nếu hệ thống tự vào PiP không qua bước kiểm tra này thì tắt thêm ở Cài đặt, Ứng dụng, mục "Hình trong hình".
